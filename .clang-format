@@ -1,0 +1,19 @@
+---
+Language: Cpp
+BasedOnStyle: WebKit
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 120
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+PointerAlignment: Left
+ReferenceAlignment: Left
+SortIncludes: false
+SpaceAfterCStyleCast: true
+SpacesInParentheses: true
+SpacesInSquareBrackets: false
+SpacesInAngles: false
+AlignAfterOpenBracket: Align
+AlignTrailingComments: true
+...

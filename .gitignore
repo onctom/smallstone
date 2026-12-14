@@ -1,0 +1,35 @@
+# Build trees
+build/
+build-*/
+cmake-build-*/
+out/
+DerivedData/
+
+# CMake / IDE
+CMakeUserPresets.json
+compile_commands.json
+.vscode/
+.idea/
+*.user
+*.user.*
+*.sln.docstates
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Plugin bundles produced by local installs
+*.vst3/
+*.component/
+*.app/
+*.lv2/
+
+# Test / tool output
+*.log
+pluginval-*/
+smallstone-preview.png
+Testing/
