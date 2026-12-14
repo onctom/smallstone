@@ -34,12 +34,12 @@ All three controls are host-automatable and saved with the session.
 
 ### Requirements
 
-- CMake 3.22 or newer
+- CMake 3.25 or newer for the bundled presets (a manual configure works from CMake 3.22)
 - A C++17 compiler (GCC, Clang, Apple Clang or MSVC)
 - JUCE 9 (the project is developed against JUCE 9.0.7)
 - Platform SDKs:
   - **Linux:** ALSA, X11, Xrandr, Xinerama, Xcursor, FreeType, Fontconfig and OpenGL headers
-  - **macOS:** Xcode command-line tools
+  - **macOS:** full Xcode (the Command Line Tools alone are not sufficient for the Xcode generator)
   - **Windows:** Visual Studio 2022 (Desktop development with C++)
 
 JUCE can be supplied in any of these ways:
@@ -69,7 +69,9 @@ build/SmallStone_artefacts/Release/
 └── VST3/SmallStone.vst3
 ```
 
-On macOS the same folder also contains `AU/SmallStone.component`.
+On macOS the same folder also contains `AU/SmallStone.component`. For an Apple Silicon–specific
+walkthrough — Xcode, Homebrew, JUCE, AU validation and DAW installation — see
+**[docs/BUILD-macOS.md](docs/BUILD-macOS.md)**.
 
 To install the plug-ins into your user plug-in folders, either copy them manually or configure with
 `-DCOPY_PLUGIN_AFTER_BUILD=TRUE` (uses JUCE's default copy locations).
@@ -140,7 +142,7 @@ pluginval --strictness-level 7 --validate \
 ```text
 .
 ├── assets/                  Embedded logo and Quicksand fonts (OFL)
-├── docs/                    Screenshots
+├── docs/                    Screenshots and platform build guides
 ├── Source/
 │   ├── PluginProcessor.*    Parameters, state, bus configuration
 │   ├── PluginEditor.*       Resizable host editor and scaling
